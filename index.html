@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Automação empresarial com IA e WhatsApp. Reduza custos, elimine retrabalho e aumente sua conversão com sistemas automáticos sob medida.">
+<meta name="keywords" content="automação empresarial, automação WhatsApp, IA para empresas, N8N, chatbot, atendimento automático, integração sistemas">
+<title>BaseOps — Automação que Gera Resultado</title>
+<link rel="stylesheet" href="./styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo"><a href="#home">Base<span>Ops</span></a></div>
+  <div class="nav-links">
+    <a href="#solucoes">Soluções</a>
+    <a href="#como-funciona">Como Funciona</a>
+    <a href="#cases">Cases</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://wa.me/5563999692324" class="nav-cta">Falar no WhatsApp →</a>
+  </div>
+
+  <div class="hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+  </div>
+  <nav class="nav-menuhamburguer">
+      <ul></ul>
+        <li><a href="#solucoes">Soluções</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <a href="https://wa.me/5563999692324" class="nav-cta">Falar no WhatsApp →</a>
+      </ul>
+  </nav>
+</nav>
+
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
+    <div class="hero-inner container">
+    <div class="hero-text">
+      <div class="hero-badge">🚀 Automação com IA de ponta</div>
+      <h1 class="hero-title">
+        Seu atendimento<br>no <span>automático</span>.<br>
+      </h1>
+      <p class="hero-sub">
+        Implantamos sistemas de automação com IA que reduzem custos operacionais, eliminam retrabalho e fazem sua empresa responder clientes 24h — sem aumentar equipe.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/5563999692324" class="btn-primary">Solicitar Diagnóstico Gratuito →</a>
+        <a href="#como-funciona" class="btn-secondary">Como Funciona</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">+120</div>
+          <div class="stat-label">automações implantadas</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">+40</div>
+          <div class="stat-label">empresas atendidas</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">67%</div>
+          <div class="stat-label">redução média de custos</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="db-flow">
+          <div class="flow-node"><div class="dot"></div>Atendimento WhatsApp</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>IA qualifica</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>Agenda</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>CRM</div>
+      </div>
+
+      <br>
+
+      <div class="chat-container">
+        <div class="chat-header">
+            <div class="avatar">Ana</div>
+            <div class="status-info">
+                <h4>Ana Julia</h4>
+                <span>Online</span>
+            </div>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+        </div>
+    </div>
+      <!-- <div class="floating-tag">↑ 3x mais leads</div>
+      <div class="dashboard">
+        <div class="db-header">
+          <div class="db-dot r"></div>
+          <div class="db-dot y"></div>
+          <div class="db-dot g"></div>
+          <span class="db-title">Painel de Automações — BaseOps</span>
+        </div>
+        <div class="db-body">
+          <div class="db-metrics">
+            <div class="metric-card">
+              <div class="metric-val green">1.247</div>
+              <div class="metric-lbl">Leads captados</div>
+              <div class="metric-chg">↑ 34% este mês</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">R$18.4k</div>
+              <div class="metric-lbl">Custo evitado</div>
+              <div class="metric-chg" style="color:var(--accent)">↑ este mês</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">98.7%</div>
+              <div class="metric-lbl">Uptime</div>
+              <div class="metric-chg">24h ativo</div>
+            </div>
+          </div>
+          <div class="db-chart">
+            <div class="chart-title">Atendimentos automáticos — últimos 7 dias</div>
+            <div class="bars">
+              <div class="bar" style="height:40%"></div>
+              <div class="bar" style="height:55%"></div>
+              <div class="bar" style="height:48%"></div>
+              <div class="bar" style="height:72%"></div>
+              <div class="bar active" style="height:85%"></div>
+              <div class="bar active" style="height:90%"></div>
+              <div class="bar active" style="height:100%"></div>
+            </div>
+          </div>
+          <div class="db-flow">
+            <div class="flow-node"><div class="dot"></div>Atendimento WhatsApp</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>IA qualifica</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>Agenda</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node"><div class="dot"></div>CRM</div>
+          </div> -->
+    </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- PROBLEMAS -->
+<section id="problemas">
+  <div class="container">
+    <span class="section-tag">Reconhece isso?</span>
+    <h2 class="section-title">Esses problemas estão te custando dinheiro todos os dias</h2>
+    <p class="section-sub">Cada lead que demora pra receber resposta é dinheiro perdido. Cada processo manual é custo invisível.</p>
+    <div class="problems-grid">
+      <div class="problem-card">
+        <div class="problem-icon">⏳</div>
+        <div>
+          <div class="problem-title">Demora no atendimento</div>
+          <div class="problem-desc">Clientes esperam horas por uma resposta. Enquanto isso, eles compram da concorrência.</div>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">💸</div>
+        <div>
+          <div class="problem-title">Leads Esfriando</div>
+          <div class="problem-desc">Você investe em tráfego, mas sem follow-up automático, a maioria dos leads esfria e some.</div>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">😓</div>
+        <div>
+          <div class="problem-title">Equipe sobrecarregada</div>
+          <div class="problem-desc">Seu time perde horas respondendo as mesmas perguntas repetitivas todo dia.</div>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🔄</div>
+        <div>
+          <div class="problem-title">Retrabalho constante</div>
+          <div class="problem-desc">Informações em plataformas diferentes, dados duplicados e processos feitos na mão.</div>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📉</div>
+        <div>
+          <div class="problem-title">Baixa conversão</div>
+          <div class="problem-desc">Sem um funil automatizado, o lead esfria entre o primeiro contato e o fechamento.</div>
+        </div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🌙</div>
+        <div>
+          <div class="problem-title">Sem atendimento fora do horário</div>
+          <div class="problem-desc">Quando o cliente entra em contato às 22h, sua empresa está offline. Ele não volta.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÕES -->
+<section id="solucoes">
+  <div class="container">
+    <span class="section-tag">Nossas Soluções</span>
+    <h2 class="section-title">Automações que transformam operação em resultado</h2>
+    <p class="section-sub">Cada solução é construída para o seu negócio — não é template, é estratégia.</p>
+    <div class="solutions-list">
+      <div class="solution-item">
+        <div class="sol-col">
+          <div class="sol-tag problema">Problema</div>
+          <div class="sol-text">Atendimento lento no WhatsApp perdendo leads a qualquer hora</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag solucao">Solução</div>
+          <div class="sol-text">Chatbot com IA no WhatsApp respondendo, qualificando e agendando 24h por dia</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag beneficio">Resultado</div>
+          <div class="sol-text">Atendimento imediato a qualquer hora, sem custo de funcionário extra</div>
+        </div>
+      </div>
+      <div class="solution-item">
+        <div class="sol-col">
+          <div class="sol-tag problema">Problema</div>
+          <div class="sol-text">Leads entram mas ninguém faz follow-up — equipe não dá conta</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag solucao">Solução</div>
+          <div class="sol-text">Funil automatizado com mensagens sequenciais via WhatsApp e e-mail integrado ao CRM</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag beneficio">Resultado</div>
+          <div class="sol-text">Nenhum lead esquecido, taxa de conversão até 3x maior</div>
+        </div>
+      </div>
+      <div class="solution-item">
+        <div class="sol-col">
+          <div class="sol-tag problema">Problema</div>
+          <div class="sol-text">Agendamentos manuais gerando conflitos, falhas e retrabalho</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag solucao">Solução</div>
+          <div class="sol-text">Sistema de agendamento automático integrado à agenda, com confirmação e lembrete automáticos</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag beneficio">Resultado</div>
+          <div class="sol-text">Zero conflito de horário, menos faltas e equipe focada no que importa</div>
+        </div>
+      </div>
+      <div class="solution-item">
+        <div class="sol-col">
+          <div class="sol-tag problema">Problema</div>
+          <div class="sol-text">Dados espalhados em planilhas, WhatsApp e e-mail sem controle</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag solucao">Solução</div>
+          <div class="sol-text">Integração de CRM com todos os canais — dados centralizados, histórico completo</div>
+        </div>
+        <div class="sol-col">
+          <div class="sol-tag beneficio">Resultado</div>
+          <div class="sol-text">Visibilidade total do funil, decisões baseadas em dados reais</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <span class="section-tag">Processo</span>
+    <h2 class="section-title">Da conversa à automação em 4 etapas</h2>
+    <p class="section-sub">Simples, direto e sem dor de cabeça para você. Toda a complexidade fica com a gente.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-title">Diagnóstico</div>
+        <div class="step-desc">Entendemos sua operação, gargalos e oportunidades de automação com uma conversa estratégica gratuita.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-title">Planejamento</div>
+        <div class="step-desc">Desenhamos a arquitetura da solução: fluxos, integrações, ferramentas e cronograma de entrega.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-title">Implementação</div>
+        <div class="step-desc">Construímos, testamos e implantamos o sistema. Você acompanha cada etapa sem complicação técnica.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-title">Otimização</div>
+        <div class="step-desc">Monitoramos os resultados e otimizamos continuamente para maximizar o retorno da automação.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section id="beneficios">
+  <div class="container">
+    <span class="section-tag">Benefícios</span>
+    <h2 class="section-title">O que muda na sua operação</h2>
+    <p class="section-sub">Resultados concretos, não promessas vazias.</p>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">💰</div>
+        <div class="benefit-title">Redução de Custos</div>
+        <div class="benefit-desc">Automatize tarefas manuais e reduza até 60% do custo operacional com atendimento e processos repetitivos.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">⚡</div>
+        <div class="benefit-title">Agilidade Operacional</div>
+        <div class="benefit-desc">Processos que demoravam horas passam a acontecer em segundos, sem intervenção humana.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🕐</div>
+        <div class="benefit-title">Atendimento 24h</div>
+        <div class="benefit-desc">Seu negócio nunca para. Responde, qualifica e agenda mesmo à meia-noite, fins de semana e feriados.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📈</div>
+        <div class="benefit-title">Mais Conversão</div>
+        <div class="benefit-desc">Follow-up automático e respostas imediatas aumentam drasticamente a taxa de fechamento.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🔗</div>
+        <div class="benefit-title">Integração Total</div>
+        <div class="benefit-desc">WhatsApp, CRM, Google, e-mail e sistemas internos funcionando como um só. Sem silos de informação.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📊</div>
+        <div class="benefit-title">Visibilidade e Controle</div>
+        <div class="benefit-desc">Painéis em tempo real para acompanhar leads, conversões e desempenho das automações.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🚀</div>
+        <div class="benefit-title">Escalabilidade</div>
+        <div class="benefit-desc">Atenda 10x mais clientes sem contratar. A automação cresce junto com sua demanda.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">✅</div>
+        <div class="benefit-title">Zero Retrabalho</div>
+        <div class="benefit-desc">Dados fluem automaticamente entre sistemas. Fim das planilhas, cópias manuais e erros humanos.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTORIDADE -->
+<section id="autoridade">
+  <div class="container">
+    <span class="section-tag">Autoridade</span>
+    <h2 class="section-title">Números que comprovam o resultado</h2>
+    <div class="numbers-row">
+      <div class="number-block">
+        <div class="number-val">+120</div>
+        <div class="number-label">Automações entregues</div>
+      </div>
+      <div class="number-block">
+        <div class="number-val">+40</div>
+        <div class="number-label">Empresas atendidas</div>
+      </div>
+      <div class="number-block">
+        <div class="number-val">R$2M+</div>
+        <div class="number-label">Economizados pelos clientes</div>
+      </div>
+      <div class="number-block">
+        <div class="number-val">98%</div>
+        <div class="number-label">Índice de satisfação</div>
+      </div>
+    </div>
+    <h3 style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;color:var(--muted);margin-bottom:1.25rem;text-align:center">Tecnologias que utilizamos</h3>
+    <div class="integrations">
+      <div class="integration-pill"><div class="int-dot"></div>N8N</div>
+      <div class="integration-pill"><div class="int-dot"></div>Evolution API</div>
+      <div class="integration-pill"><div class="int-dot"></div>OpenAI / ChatGPT</div>
+      <div class="integration-pill"><div class="int-dot"></div>WhatsApp Business</div>
+      <div class="integration-pill"><div class="int-dot"></div>Google Workspace</div>
+      <div class="integration-pill"><div class="int-dot"></div>RD Station</div>
+      <div class="integration-pill"><div class="int-dot"></div>Kommo CRM</div>
+      <div class="integration-pill"><div class="int-dot"></div>Typebot</div>
+      <div class="integration-pill"><div class="int-dot"></div>Make / Zapier</div>
+      <div class="integration-pill"><div class="int-dot"></div>Supabase</div>
+      <div class="integration-pill"><div class="int-dot"></div>APIs REST</div>
+      <div class="integration-pill"><div class="int-dot"></div>Webhooks</div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases">
+  <div class="container">
+    <span class="section-tag">Cases Reais</span>
+    <h2 class="section-title">Antes e depois da automação</h2>
+    <p class="section-sub">Resultados reais de empresas como a sua.</p>
+    <div class="cases-grid">
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-niche">Clínica Médica</span>
+        </div>
+        <div class="case-body">
+          <div class="case-row">
+            <div class="case-block">
+              <div class="case-block-tag antes">Antes</div>
+              <div class="case-block-text">Recepcionista sobrecarregada, pacientes esperando retorno, 30% de faltas nas consultas</div>
+            </div>
+            <div class="case-block">
+              <div class="case-block-tag depois">Depois</div>
+              <div class="case-block-text">Agendamento automático 24h, confirmação e lembrete via WhatsApp, integração com Google Agenda</div>
+            </div>
+          </div>
+          <div class="case-result">✦ Faltas reduziram 72% · R$8.000/mês economizados em equipe administrativa</div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-niche">Imobiliária</span>
+        </div>
+        <div class="case-body">
+          <div class="case-row">
+            <div class="case-block">
+              <div class="case-block-tag antes">Antes</div>
+              <div class="case-block-text">Corretores perdendo leads por demora no retorno — média de 4 horas para primeiro contato</div>
+            </div>
+            <div class="case-block">
+              <div class="case-block-tag depois">Depois</div>
+              <div class="case-block-text">Chatbot responde em 8 segundos, qualifica o lead e distribui para o corretor certo no CRM</div>
+            </div>
+          </div>
+          <div class="case-result">✦ Taxa de conversão +180% · 3x mais visitas agendadas no primeiro mês</div>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-header">
+          <span class="case-niche">E-commerce</span>
+        </div>
+        <div class="case-body">
+          <div class="case-row">
+            <div class="case-block">
+              <div class="case-block-tag antes">Antes</div>
+              <div class="case-block-text">SAC manual no WhatsApp, 200+ mensagens por dia, equipe de 3 pessoas não dava conta</div>
+            </div>
+            <div class="case-block">
+              <div class="case-block-tag depois">Depois</div>
+              <div class="case-block-text">IA resolve 85% dos chamados automaticamente, escalando apenas casos complexos para humanos</div>
+            </div>
+          </div>
+          <div class="case-result">✦ 85% de atendimentos resolvidos sem humano · Equipe de SAC reduzida de 3 para 1 pessoa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <span class="section-tag">Depoimentos</span>
+    <h2 class="section-title">O que nossos clientes dizem</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Em menos de 30 dias, nossa clínica já tinha o agendamento funcionando automaticamente. As faltas caíram pela metade e nossa equipe ficou mais tranquila para focar no atendimento."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">DR</div>
+          <div>
+            <div class="author-name">Dr. Ricardo M.</div>
+            <div class="author-role">Diretor — Clínica Saúde Plena</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Antes eu respondia manualmente 150 mensagens por dia. Hoje o chatbot resolve tudo e eu foco nos fechamentos. Meu faturamento dobrou em 2 meses."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">CS</div>
+          <div>
+            <div class="author-name">Camila S.</div>
+            <div class="author-role">Corretora — Imóveis Premium SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"A integração do N8N com nosso CRM foi transformadora. Todos os dados fluem automaticamente e finalmente temos visibilidade real do funil de vendas."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MF</div>
+          <div>
+            <div class="author-name">Marcos F.</div>
+            <div class="author-role">CEO — Distribuidora RegionMax</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+  <div class="container">
+    <span class="section-tag">Por que BaseOps</span>
+    <h2 class="section-title">O que nos diferencia das demais agências</h2>
+    <div class="diffs-grid">
+      <div class="diff-card">
+        <div class="diff-icon">🎯</div>
+        <div class="diff-title">Foco em Resultado</div>
+        <div class="diff-desc">Não vendemos tecnologia. Vendemos resultado mensurável para o seu negócio.</div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">⚙️</div>
+        <div class="diff-title">Solução sob Medida</div>
+        <div class="diff-desc">Nenhum sistema genérico. Tudo construído para a realidade da sua operação.</div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🚀</div>
+        <div class="diff-title">Entrega Rápida</div>
+        <div class="diff-desc">Primeiras automações funcionando em até 7 dias corridos após o planejamento.</div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🛡️</div>
+        <div class="diff-title">Suporte Contínuo</div>
+        <div class="diff-desc">Monitoramento e suporte pós-implementação. Você nunca fica sozinho.</div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">📊</div>
+        <div class="diff-title">ROI Transparente</div>
+        <div class="diff-desc">Mostramos em números o que a automação está gerando para o seu negócio.</div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-icon">🔒</div>
+        <div class="diff-title">Segurança e LGPD</div>
+        <div class="diff-desc">Todos os sistemas seguem as normas de proteção de dados vigentes no Brasil.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container" style="text-align:center">
+    <span class="section-tag">Dúvidas Frequentes</span>
+    <h2 class="section-title">Perguntas que a maioria nos faz antes de começar</h2>
+    <div class="faq-list" style="text-align:left">
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Quanto custa uma automação? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>Cada projeto é único. O investimento depende da complexidade das automações, número de integrações e volume de uso. Nossos projetos partem de R$1.500 e normalmente se pagam em 30 a 90 dias com a redução de custos gerada. Agende um diagnóstico gratuito para receber uma proposta personalizada.</p></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Quanto tempo leva para implementar? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>As primeiras automações entram em funcionamento em até 7 dias corridos. Projetos mais complexos com múltiplas integrações podem levar de 2 a 4 semanas. Trabalhamos com cronogramas claros e transparência total.</p></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Preciso trocar meus sistemas atuais? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>Na maioria dos casos, não. Trabalhamos com as ferramentas que você já usa — WhatsApp, Google, CRM, ERP — e conectamos tudo através de integrações. Só sugerimos trocas quando o sistema atual cria um gargalo real.</p></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Funciona para o meu tipo de negócio? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>Atendemos empresas de vários segmentos: clínicas, imobiliárias, e-commerces, restaurantes, escritórios, escolas, prestadores de serviço e distribuidoras. Se você tem processos repetitivos, atendimento por WhatsApp ou queira mais agilidade comercial, temos soluções para você.</p></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Preciso de equipe técnica para operar? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>Não. Entregamos os sistemas prontos e treinamos sua equipe para usar de forma simples, sem conhecimento técnico. Toda a manutenção e atualização é responsabilidade nossa.</p></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q">Tem suporte após a entrega? <span class="faq-arrow">+</span></div>
+        <div class="faq-a"><p>Sim. Oferecemos planos de manutenção mensais com monitoramento, ajustes e suporte via WhatsApp. Você nunca fica com um sistema parado sem resposta.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta-final">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-glow"></div>
+      <span class="section-tag" style="position:relative">Diagnóstico Gratuito</span>
+      <h2 class="cta-title" style="position:relative">Descubra quanto sua empresa pode <span>economizar</span> com automação</h2>
+      <p class="cta-sub" style="position:relative">Em 30 minutos de conversa, mapeamos os gargalos da sua operação e mostramos, em números, o impacto que a automação pode gerar.</p>
+      <a href="https://wa.me/5563999692324" class="btn-primary" style="display:inline-flex;position:relative">Solicitar Diagnóstico Gratuito →</a>
+      <p class="cta-disclaimer" style="position:relative">Sem compromisso. Sem enrolação. Só resultado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">Base<span>Ops</span></div>
+      <p>Automação empresarial com IA que gera resultado real. Atendimento, vendas e processos no automático.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/baseops" class="social-link">
+          <img src="./assets/instagram-2016-logo-svgrepo-com.svg" alt="Instagram" style="width:20px;height:20px;filter:invert(100%) sepia(100%) grayscale(100%);">
+        </a>
+        <a href="mailto:contato@flowops.com.br" alt="email" class="social-link">
+          <img src="./assets/email-svgrepo-com.svg" alt="Email" style="width:20px;height:20px;filter:invert(100%) sepia(100%) grayscale(100%);">
+        </a>
+        <a href="https://wa.me/5563999692324" class="social-link">
+          <img src="./assets/whatsapp-color-svgrepo-com.svg" alt="WhatsApp" style="width:20px;height:20px;filter:invert(100%) sepia(100%) grayscale(100%);">
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Soluções</h4>
+      <a href="#">Chatbot WhatsApp</a>
+      <a href="#">Automação de Leads</a>
+      <a href="#">Integração CRM</a>
+      <a href="#">Agendamento Automático</a>
+      <a href="#">Funil Automatizado</a>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <a href="#">Sobre Nós</a>
+      <a href="#">Cases</a>
+      <a href="#">Contato</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5563999692324">WhatsApp</a>
+      <a href="mailto:contato@flowops.com.br">contato@flowops.com.br</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 BaseOps. Todos os direitos reservados.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Política de Privacidade</a>
+      <a href="#">LGPD</a>
+      <a href="#">Termos de Uso</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/5563999692324" class="whatsapp-float" title="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+function toggleFaq(el){
+  const isOpen=el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)el.classList.add('open');
+}
+function toggleMenu(btn){
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('.nav-menuhamburguer');
+  // Liga/desliga a classe 'active' em ambos
+  hamburger.classList.toggle('active');
+  navMenu.classList.toggle('active');
+
+}
+
+// Animação de entrada dos elementos
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity='1';
+      entry.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.1});
+
+document.querySelectorAll('.problem-card,.benefit-card,.case-card,.testimonial-card,.diff-card,.solution-item,.step').forEach(el=>{
+  el.style.opacity='0';
+  el.style.transform='translateY(20px)';
+  el.style.transition='opacity .5s ease, transform .5s ease';
+  observer.observe(el);
+});
+</script>
+    <script>
+        // Configuração do diálogo do chat
+        const conversation = [
+            { sender: 'user', text: 'Olá! gostaria de marcar uma consulta' },
+            { sender: 'bot', text: 'Bem-vindo a Clinica OdontoDente! que dia seria bom para você?' },
+            { sender: 'user', text: 'Quarta-feira, as 10:00!' },
+            { sender: 'bot', text: 'Perfeito, sua consulta está agendada para quarta-feira às 10:00.' },
+            { sender: 'user', text: 'Muito obrigado!' }
+        ];
+
+        const chatMessages = document.getElementById('chat-messages');
+        let currentMessageIndex = 0;
+
+        // Função que cria o efeito de "Digitando..."
+        function showTypingIndicator() {
+            const indicator = document.createElement('div');
+            indicator.className = 'typing-indicator';
+            indicator.id = 'typing-indicator';
+            indicator.innerHTML = `
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            `;
+            chatMessages.appendChild(indicator);
+            scrollToBottom();
+        }
+
+        // Remove o indicador de digitação
+        function removeTypingIndicator() {
+            const indicator = document.getElementById('typing-indicator');
+            if (indicator) indicator.remove();
+        }
+
+        // Rola a tela para baixo suavemente
+        function scrollToBottom() {
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Função principal que gerencia o fluxo de mensagens
+        function processConversation() {
+            // Se chegou ao fim da conversa, limpa o chat e reinicia após uma pausa
+            if (currentMessageIndex >= conversation.length) {
+                setTimeout(() => {
+                    chatMessages.innerHTML = '';
+                    currentMessageIndex = 0;
+                    processConversation();
+                }, 3500); // Tempo que a última mensagem fica visível antes do reset
+                return;
+            }
+
+            const messageData = conversation[currentMessageIndex];
+            
+            // Define tempos de resposta baseados em quem está enviando
+            const typingTime = messageData.sender === 'bot' ? 1500 : 800; 
+            const readingTime = 1000; // Pausa antes de começar a próxima ação
+
+            // Se for o bot, simula ele "digitando" antes de enviar
+            if (messageData.sender === 'bot') {
+                showTypingIndicator();
+                
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    appendMessage(messageData);
+                    currentMessageIndex++;
+                    setTimeout(processConversation, readingTime);
+                }, typingTime);
+            } else {
+                // Se for o usuário, manda direto (ou com um delay curto simulando envio)
+                setTimeout(() => {
+                    appendMessage(messageData);
+                    currentMessageIndex++;
+                    setTimeout(processConversation, readingTime);
+                }, 500);
+            }
+        }
+
+        // Adiciona a bolha de mensagem no DOM
+        function appendMessage(data) {
+            const messageElement = document.createElement('div');
+            messageElement.className = `message ${data.sender}`;
+            messageElement.innerText = data.text;
+            chatMessages.appendChild(messageElement);
+            scrollToBottom();
+        }
+
+        // Inicia a animação assim que a página carrega
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(processConversation, 500);
+        });
+    </script>
+</body>
+</html>
